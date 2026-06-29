@@ -3,6 +3,7 @@ package rewards.internal.account;
 import common.money.MonetaryAmount;
 import common.money.Percentage;
 import org.springframework.dao.EmptyResultDataAccessException;
+import org.springframework.stereotype.Repository;
 
 import javax.sql.DataSource;
 import java.sql.Connection;
@@ -21,6 +22,7 @@ import java.sql.SQLException;
  *   with @Autowired.
  */
 
+@Repository("accountRepository")
 public class JdbcAccountRepository implements AccountRepository {
 
 	private DataSource dataSource;

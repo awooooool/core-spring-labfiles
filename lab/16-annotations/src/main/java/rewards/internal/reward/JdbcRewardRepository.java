@@ -1,6 +1,7 @@
 package rewards.internal.reward;
 
 import common.datetime.SimpleDate;
+import org.springframework.stereotype.Repository;
 import rewards.AccountContribution;
 import rewards.Dining;
 import rewards.RewardConfirmation;
@@ -21,6 +22,7 @@ import java.sql.*;
  *   with @Autowired.
  */
 
+@Repository("rewardRepository")
 public class JdbcRewardRepository implements RewardRepository {
 
 	private DataSource dataSource;
